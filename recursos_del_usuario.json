@@ -1,0 +1,2720 @@
+[
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7010"
+    },
+    "nombre": "La Sombra del Viento",
+    "genero": "Misterio",
+    "plataforma": "Audible",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-05-15T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una obra maestra de la narrativa, con una trama envolvente y personajes inolvidables.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7011"
+    },
+    "nombre": "Stranger Things",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Muy enganchado con la trama y la ambientación de los 80s. ¡Ya quiero ver el siguiente episodio!",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7012"
+    },
+    "nombre": "El Señor de los Anillos: La Comunidad del Anillo",
+    "genero": "Fantasía",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-06-20T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un clásico del cine que nunca decepciona. Visualmente impresionante y con una historia épica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7013"
+    },
+    "nombre": "Cien años de soledad",
+    "genero": "Realismo Mágico",
+    "plataforma": null,
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Lo tengo en la lista de pendientes desde hace tiempo. ¡Espero empezarlo pronto!",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7014"
+    },
+    "nombre": "Breaking Bad",
+    "genero": "Drama",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-10T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una de las mejores series de la historia. El desarrollo de los personajes es increíble.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7015"
+    },
+    "nombre": "Dune",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-07-22T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Visualmente espectacular, aunque la trama a veces es un poco lenta. Esperando la segunda parte.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7016"
+    },
+    "nombre": "Harry Potter y la piedra filosofal",
+    "genero": "Fantasía",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-04-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un viaje nostálgico. Un inicio perfecto para una saga mágica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7017"
+    },
+    "nombre": "The Mandalorian",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encantan las aventuras en el universo de Star Wars. El personaje de Grogu es adorable.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7018"
+    },
+    "nombre": "Interestelar",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Todo el mundo habla de ella, la tengo guardada para verla este fin de semana.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7019"
+    },
+    "nombre": "El Padrino",
+    "genero": "Crimen",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-20T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un film que se merece su reputación. Un clásico que hay que ver.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701a"
+    },
+    "nombre": "El problema de los tres cuerpos",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me está gustando mucho, aunque a veces es un poco compleja.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701b"
+    },
+    "nombre": "Juego de Tronos",
+    "genero": "Fantasía",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-02-14T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Las primeras temporadas son espectaculares, el final es un poco decepcionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701c"
+    },
+    "nombre": "La casa de papel",
+    "genero": "Crimen",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2023-08-01T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Entretenida, pero se alarga demasiado.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701d"
+    },
+    "nombre": "El nombre del viento",
+    "genero": "Fantasía",
+    "plataforma": null,
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me está gustando mucho la prosa del autor.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701e"
+    },
+    "nombre": "Spider-Man: Across the Spider-Verse",
+    "genero": "Animación",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Visualmente una obra de arte, con una historia emocionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d701f"
+    },
+    "nombre": "The Last of Us",
+    "genero": "Drama",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-04-19T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Increíble adaptación del videojuego. Actuaciones de 10.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7020"
+    },
+    "nombre": "El Principito",
+    "genero": "Aventura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2023-11-05T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un libro con un mensaje muy bonito y profundo. Ideal para todas las edades.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7021"
+    },
+    "nombre": "Los Bridgerton",
+    "genero": "Romance",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una serie ligera y entretenida para pasar el rato.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7022"
+    },
+    "nombre": "Blade Runner 2049",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es muy buena, la tengo en mi lista.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7023"
+    },
+    "nombre": "El resplandor",
+    "genero": "Terror",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-08T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un clásico del terror psicológico. La actuación de Jack Nicholson es magistral.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7024"
+    },
+    "nombre": "Sherlock Holmes",
+    "genero": "Misterio",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-25T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Muy buena, aunque la última temporada se sintió un poco forzada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7025"
+    },
+    "nombre": "La metamorfosis",
+    "genero": "Literatura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-02-11T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Interesante, pero un poco extraña para mi gusto.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7026"
+    },
+    "nombre": "The Crown",
+    "genero": "Drama Histórico",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encanta la recreación de la historia de la realeza británica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7027"
+    },
+    "nombre": "Pulp Fiction",
+    "genero": "Crimen",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-02T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "El estilo de Tarantino es inconfundible. Diálogos geniales y personajes icónicos.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7028"
+    },
+    "nombre": "La chica del tren",
+    "genero": "Thriller",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-06-25T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una lectura muy rápida y llena de giros inesperados. Me mantuvo enganchado.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7029"
+    },
+    "nombre": "The Witcher",
+    "genero": "Fantasía",
+    "plataforma": "Netflix",
+    "estado": "Pendiente",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la historia, pero prefiero los libros. Quizá la vea más adelante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702a"
+    },
+    "nombre": "Parásitos",
+    "genero": "Thriller",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-07-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película impresionante, con una crítica social muy potente.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702b"
+    },
+    "nombre": "Mindhunter",
+    "genero": "Crimen",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-18T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Muy bien hecha, con entrevistas y diálogos que te atrapan. Lástima que no haya más temporadas.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702c"
+    },
+    "nombre": "La Guerra de las Galaxias: Episodio IV - Una nueva esperanza",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-20T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un clásico del cine de aventuras, aunque los efectos especiales han envejecido un poco.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702d"
+    },
+    "nombre": "El Alquimista",
+    "genero": "Aventura",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-10T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Un libro inspirador, aunque un poco simple para mi gusto.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702e"
+    },
+    "nombre": "La casa del dragón",
+    "genero": "Fantasía",
+    "plataforma": "HBO Max",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Muy prometedora. Me encanta volver al mundo de Westeros.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d702f"
+    },
+    "nombre": "Batman: El Caballero de la Noche",
+    "genero": "Acción",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-14T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "La mejor película de superhéroes que he visto. Heath Ledger es impresionante como el Joker.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7030"
+    },
+    "nombre": "El código Da Vinci",
+    "genero": "Misterio",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una lectura ligera y entretenida. Aún no he llegado a la mitad.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7031"
+    },
+    "nombre": "Chernobyl",
+    "genero": "Drama Histórico",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una serie increíblemente bien hecha y desgarradora. Es un 'must-see'.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7032"
+    },
+    "nombre": "El gran Gatsby",
+    "genero": "Clásico",
+    "plataforma": "Audible",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Tengo ganas de leer este clásico, pero aún no he encontrado el momento.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7033"
+    },
+    "nombre": "La La Land",
+    "genero": "Musical",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-02-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película visualmente hermosa y con una banda sonora que te atrapa.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7034"
+    },
+    "nombre": "Vikings",
+    "genero": "Acción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encantan las batallas y la cultura nórdica. Muy entretenida.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7035"
+    },
+    "nombre": "El fin de la infancia",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me lo han recomendado mucho, pero aún no me decido a empezar.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7036"
+    },
+    "nombre": "El lobo de Wall Street",
+    "genero": "Biográfico",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-15T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una película muy intensa y con una actuación brutal de DiCaprio.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7037"
+    },
+    "nombre": "The Office (US)",
+    "genero": "Comedia",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2023-12-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "La mejor comedia de oficina. Me reí muchísimo con cada temporada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7038"
+    },
+    "nombre": "El diario de Ana Frank",
+    "genero": "Historia",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-02T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un relato conmovedor y necesario. Nos recuerda la importancia de la memoria.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7039"
+    },
+    "nombre": "Arcane",
+    "genero": "Animación",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una de las mejores series de animación que he visto en años. Con una historia muy bien contada y visualmente impresionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703a"
+    },
+    "nombre": "El Exorcista",
+    "genero": "Terror",
+    "plataforma": "HBO Max",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un clásico que me da un poco de miedo ver, pero tengo que hacerlo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703b"
+    },
+    "nombre": "Harry Potter y el prisionero de Azkaban",
+    "genero": "Fantasía",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-10T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Mejoró mucho la saga de películas. Alfonso Cuarón hizo un gran trabajo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703c"
+    },
+    "nombre": "El juego de Ender",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una lectura muy interesante sobre estrategia y guerra.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703d"
+    },
+    "nombre": "Succession",
+    "genero": "Drama",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-12T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una joya de la televisión. Diálogos brillantes y actuaciones de otro nivel.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703e"
+    },
+    "nombre": "The Social Network",
+    "genero": "Biográfico",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-08T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Me gustó ver cómo nació Facebook. Aaron Sorkin es un genio con los guiones.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d703f"
+    },
+    "nombre": "A Song of Ice and Fire",
+    "genero": "Fantasía",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Los libros son mucho mejores que la serie. Tienen mucho más detalle.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7040"
+    },
+    "nombre": "Hereditary",
+    "genero": "Terror",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película perturbadora y muy bien dirigida. Te deja pensando.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7041"
+    },
+    "nombre": "Friends",
+    "genero": "Comedia",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2023-10-10T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un clásico que siempre hace reír. Las primeras temporadas son las mejores.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7042"
+    },
+    "nombre": "1984",
+    "genero": "Distopía",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un libro que tengo que leer sí o sí. Parece muy relevante hoy en día.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7043"
+    },
+    "nombre": "Arrival",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-20T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película de ciencia ficción que te hace pensar. Muy original y emotiva.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7044"
+    },
+    "nombre": "Merlina",
+    "genero": "Misterio",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La estoy viendo con mi familia, es muy divertida y tiene un estilo único.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7045"
+    },
+    "nombre": "El guardián entre el centeno",
+    "genero": "Clásico",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-04-18T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "No me llegó a conectar con el protagonista. Es un libro que divide opiniones.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7046"
+    },
+    "nombre": "The Queen's Gambit",
+    "genero": "Drama",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-01-22T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Me gustó mucho, el ajedrez se ve fascinante. La dirección artística es impecable.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7047"
+    },
+    "nombre": "Coco",
+    "genero": "Animación",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2023-12-25T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película preciosa, con una historia emotiva y una cultura muy bien representada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7048"
+    },
+    "nombre": "Dune (Libro)",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La estoy leyendo después de ver la película. Es bastante densa pero fascinante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7049"
+    },
+    "nombre": "Black Mirror",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Algunos episodios son geniales, otros no tanto. Voy por la temporada 3.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704a"
+    },
+    "nombre": "Inception",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-12T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película que te vuela la cabeza. Christopher Nolan es un maestro.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704b"
+    },
+    "nombre": "IT",
+    "genero": "Terror",
+    "plataforma": "Netflix",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es muy buena, pero no me atrevo a verla solo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704c"
+    },
+    "nombre": "La sombra de lo que fuimos",
+    "genero": "Misterio",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-21T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un thriller español que me sorprendió para bien. La historia te mantiene enganchado.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704d"
+    },
+    "nombre": "Avatar: El camino del agua",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-06-01T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Visualmente es un espectáculo, pero la trama es muy simple.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704e"
+    },
+    "nombre": "Sandman",
+    "genero": "Fantasía",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La adaptación del cómic me parece bastante fiel. Me está gustando la estética y la historia.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d704f"
+    },
+    "nombre": "La canción de Aquiles",
+    "genero": "Mitología",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-15T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una versión preciosa y emotiva de la historia de la Guerra de Troya.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7050"
+    },
+    "nombre": "El club de la lucha",
+    "genero": "Thriller",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película de culto que te hace reflexionar sobre la sociedad y el consumismo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7051"
+    },
+    "nombre": "El Silmarillion",
+    "genero": "Fantasía",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es difícil, pero soy un gran fan de Tolkien.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7052"
+    },
+    "nombre": "Mad Men",
+    "genero": "Drama Histórico",
+    "plataforma": "HBO Max",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la ambientación de los 60s y el desarrollo psicológico de los personajes.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7053"
+    },
+    "nombre": "Whiplash",
+    "genero": "Drama",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película muy intensa sobre la obsesión por la perfección. El final es impactante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7054"
+    },
+    "nombre": "Normal People",
+    "genero": "Romance",
+    "plataforma": "Amazon Prime",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una serie muy sensible sobre la relación de dos personas a lo largo de los años.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7055"
+    },
+    "nombre": "El hombre invisible",
+    "genero": "Thriller",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-20T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una buena actualización del clásico. Tensión constante y una protagonista fantástica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7056"
+    },
+    "nombre": "La Fundación",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Apple TV",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Visualmente es increíble, pero la trama es un poco difícil de seguir.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7057"
+    },
+    "nombre": "El psicoanalista",
+    "genero": "Thriller",
+    "plataforma": "Audible",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-06-08T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un thriller psicológico muy bien logrado. El final es sorprendente.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7058"
+    },
+    "nombre": "The Handmaid's Tale",
+    "genero": "Distopía",
+    "plataforma": "Amazon Prime",
+    "estado": "Pendiente",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un tema duro, pero muy importante. Quiero verla, pero me da un poco de miedo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7059"
+    },
+    "nombre": "Mad Max: Fury Road",
+    "genero": "Acción",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-25T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Pura adrenalina de principio a fin. Un espectáculo visual y auditivo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705a"
+    },
+    "nombre": "El nombre de la rosa",
+    "genero": "Misterio",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-01-10T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una lectura exigente pero muy gratificante. La ambientación histórica es fascinante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705b"
+    },
+    "nombre": "Peaky Blinders",
+    "genero": "Crimen",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la estética y el personaje de Tommy Shelby. La música es genial.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705c"
+    },
+    "nombre": "Coraline",
+    "genero": "Animación",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-09T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una película de animación 'stop-motion' muy original y con una atmósfera única.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705d"
+    },
+    "nombre": "Sapiens: De animales a dioses",
+    "genero": "Historia",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un libro que te hace replantearte muchas cosas. Muy interesante y bien escrito.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705e"
+    },
+    "nombre": "Avatar",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-10T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Visualmente un hito, pero la historia es un poco predecible.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d705f"
+    },
+    "nombre": "The Mandalorian",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encantan las aventuras en el universo de Star Wars. El personaje de Grogu es adorable.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7060"
+    },
+    "nombre": "El nombre del viento",
+    "genero": "Fantasía",
+    "plataforma": null,
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me está gustando mucho la prosa del autor.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7061"
+    },
+    "nombre": "Spider-Man: Across the Spider-Verse",
+    "genero": "Animación",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Visualmente una obra de arte, con una historia emocionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7062"
+    },
+    "nombre": "The Last of Us",
+    "genero": "Drama",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-04-19T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Increíble adaptación del videojuego. Actuaciones de 10.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7063"
+    },
+    "nombre": "El Principito",
+    "genero": "Aventura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2023-11-05T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un libro con un mensaje muy bonito y profundo. Ideal para todas las edades.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7064"
+    },
+    "nombre": "Los Bridgerton",
+    "genero": "Romance",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una serie ligera y entretenida para pasar el rato.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7065"
+    },
+    "nombre": "Blade Runner 2049",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es muy buena, la tengo en mi lista.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7066"
+    },
+    "nombre": "El resplandor",
+    "genero": "Terror",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-08T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un clásico del terror psicológico. La actuación de Jack Nicholson es magistral.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7067"
+    },
+    "nombre": "Sherlock Holmes",
+    "genero": "Misterio",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-25T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Muy buena, aunque la última temporada se sintió un poco forzada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7068"
+    },
+    "nombre": "La metamorfosis",
+    "genero": "Literatura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-02-11T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Interesante, pero un poco extraña para mi gusto.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7069"
+    },
+    "nombre": "The Crown",
+    "genero": "Drama Histórico",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encanta la recreación de la historia de la realeza británica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706a"
+    },
+    "nombre": "Pulp Fiction",
+    "genero": "Crimen",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-02T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "El estilo de Tarantino es inconfundible. Diálogos geniales y personajes icónicos.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706b"
+    },
+    "nombre": "La chica del tren",
+    "genero": "Thriller",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-06-25T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una lectura muy rápida y llena de giros inesperados. Me mantuvo enganchado.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706c"
+    },
+    "nombre": "The Witcher",
+    "genero": "Fantasía",
+    "plataforma": "Netflix",
+    "estado": "Pendiente",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la historia, pero prefiero los libros. Quizá la vea más adelante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706d"
+    },
+    "nombre": "Parásitos",
+    "genero": "Thriller",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-07-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película impresionante, con una crítica social muy potente.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706e"
+    },
+    "nombre": "Mindhunter",
+    "genero": "Crimen",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-18T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Muy bien hecha, con entrevistas y diálogos que te atrapan. Lástima que no haya más temporadas.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d706f"
+    },
+    "nombre": "La Guerra de las Galaxias: Episodio IV - Una nueva esperanza",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-20T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un clásico del cine de aventuras, aunque los efectos especiales han envejecido un poco.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7070"
+    },
+    "nombre": "El Alquimista",
+    "genero": "Aventura",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-10T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Un libro inspirador, aunque un poco simple para mi gusto.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7071"
+    },
+    "nombre": "La casa del dragón",
+    "genero": "Fantasía",
+    "plataforma": "HBO Max",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Muy prometedora. Me encanta volver al mundo de Westeros.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7072"
+    },
+    "nombre": "Batman: El Caballero de la Noche",
+    "genero": "Acción",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-14T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "La mejor película de superhéroes que he visto. Heath Ledger es impresionante como el Joker.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7073"
+    },
+    "nombre": "El código Da Vinci",
+    "genero": "Misterio",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una lectura ligera y entretenida. Aún no he llegado a la mitad.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7074"
+    },
+    "nombre": "Chernobyl",
+    "genero": "Drama Histórico",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una serie increíblemente bien hecha y desgarradora. Es un 'must-see'.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7075"
+    },
+    "nombre": "El gran Gatsby",
+    "genero": "Clásico",
+    "plataforma": "Audible",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Tengo ganas de leer este clásico, pero aún no he encontrado el momento.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7076"
+    },
+    "nombre": "La La Land",
+    "genero": "Musical",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-02-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película visualmente hermosa y con una banda sonora que te atrapa.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7077"
+    },
+    "nombre": "Vikings",
+    "genero": "Acción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encantan las batallas y la cultura nórdica. Muy entretenida.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7078"
+    },
+    "nombre": "El fin de la infancia",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me lo han recomendado mucho, pero aún no me decido a empezar.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7079"
+    },
+    "nombre": "El lobo de Wall Street",
+    "genero": "Biográfico",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-15T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una película muy intensa y con una actuación brutal de DiCaprio.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707a"
+    },
+    "nombre": "The Office (US)",
+    "genero": "Comedia",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2023-12-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "La mejor comedia de oficina. Me reí muchísimo con cada temporada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707b"
+    },
+    "nombre": "El diario de Ana Frank",
+    "genero": "Historia",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-02T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un relato conmovedor y necesario. Nos recuerda la importancia de la memoria.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707c"
+    },
+    "nombre": "Arcane",
+    "genero": "Animación",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una de las mejores series de animación que he visto en años. Con una historia muy bien contada y visualmente impresionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707d"
+    },
+    "nombre": "El Exorcista",
+    "genero": "Terror",
+    "plataforma": "HBO Max",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un clásico que me da un poco de miedo ver, pero tengo que hacerlo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707e"
+    },
+    "nombre": "Harry Potter y el prisionero de Azkaban",
+    "genero": "Fantasía",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-10T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Mejoró mucho la saga de películas. Alfonso Cuarón hizo un gran trabajo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d707f"
+    },
+    "nombre": "El juego de Ender",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una lectura muy interesante sobre estrategia y guerra.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7080"
+    },
+    "nombre": "Succession",
+    "genero": "Drama",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-06-12T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una joya de la televisión. Diálogos brillantes y actuaciones de otro nivel.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7081"
+    },
+    "nombre": "The Social Network",
+    "genero": "Biográfico",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-08T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Me gustó ver cómo nació Facebook. Aaron Sorkin es un genio con los guiones.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7082"
+    },
+    "nombre": "A Song of Ice and Fire",
+    "genero": "Fantasía",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Los libros son mucho mejores que la serie. Tienen mucho más detalle.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7083"
+    },
+    "nombre": "Hereditary",
+    "genero": "Terror",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película perturbadora y muy bien dirigida. Te deja pensando.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7084"
+    },
+    "nombre": "Friends",
+    "genero": "Comedia",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2023-10-10T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un clásico que siempre hace reír. Las primeras temporadas son las mejores.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7085"
+    },
+    "nombre": "1984",
+    "genero": "Distopía",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un libro que tengo que leer sí o sí. Parece muy relevante hoy en día.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7086"
+    },
+    "nombre": "Arrival",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-20T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película de ciencia ficción que te hace pensar. Muy original y emotiva.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7087"
+    },
+    "nombre": "Merlina",
+    "genero": "Misterio",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La estoy viendo con mi familia, es muy divertida y tiene un estilo único.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7088"
+    },
+    "nombre": "El guardián entre el centeno",
+    "genero": "Clásico",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-04-18T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "No me llegó a conectar con el protagonista. Es un libro que divide opiniones.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7089"
+    },
+    "nombre": "The Queen's Gambit",
+    "genero": "Drama",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-01-22T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Me gustó mucho, el ajedrez se ve fascinante. La dirección artística es impecable.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708a"
+    },
+    "nombre": "Coco",
+    "genero": "Animación",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2023-12-25T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película preciosa, con una historia emotiva y una cultura muy bien representada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708b"
+    },
+    "nombre": "Dune (Libro)",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La estoy leyendo después de ver la película. Es bastante densa pero fascinante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708c"
+    },
+    "nombre": "Black Mirror",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Algunos episodios son geniales, otros no tanto. Voy por la temporada 3.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708d"
+    },
+    "nombre": "Inception",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-12T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película que te vuela la cabeza. Christopher Nolan es un maestro.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708e"
+    },
+    "nombre": "IT",
+    "genero": "Terror",
+    "plataforma": "Netflix",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es muy buena, pero no me atrevo a verla solo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d708f"
+    },
+    "nombre": "La sombra de lo que fuimos",
+    "genero": "Misterio",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-21T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un thriller español que me sorprendió para bien. La historia te mantiene enganchado.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7090"
+    },
+    "nombre": "Avatar: El camino del agua",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-06-01T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Visualmente es un espectáculo, pero la trama es muy simple.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7091"
+    },
+    "nombre": "Sandman",
+    "genero": "Fantasía",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "La adaptación del cómic me parece bastante fiel. Me está gustando la estética y la historia.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7092"
+    },
+    "nombre": "La canción de Aquiles",
+    "genero": "Mitología",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-07-15T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una versión preciosa y emotiva de la historia de la Guerra de Troya.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7093"
+    },
+    "nombre": "El club de la lucha",
+    "genero": "Thriller",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-01T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película de culto que te hace reflexionar sobre la sociedad y el consumismo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7094"
+    },
+    "nombre": "El Silmarillion",
+    "genero": "Fantasía",
+    "plataforma": "Kindle",
+    "estado": "Pendiente",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es difícil, pero soy un gran fan de Tolkien.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7095"
+    },
+    "nombre": "Mad Men",
+    "genero": "Drama Histórico",
+    "plataforma": "HBO Max",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la ambientación de los 60s y el desarrollo psicológico de los personajes.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7096"
+    },
+    "nombre": "Whiplash",
+    "genero": "Drama",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-05T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Una película muy intensa sobre la obsesión por la perfección. El final es impactante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7097"
+    },
+    "nombre": "Normal People",
+    "genero": "Romance",
+    "plataforma": "Amazon Prime",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una serie muy sensible sobre la relación de dos personas a lo largo de los años.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7098"
+    },
+    "nombre": "El hombre invisible",
+    "genero": "Thriller",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-20T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una buena actualización del clásico. Tensión constante y una protagonista fantástica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d7099"
+    },
+    "nombre": "La Fundación",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Apple TV",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Visualmente es increíble, pero la trama es un poco difícil de seguir.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709a"
+    },
+    "nombre": "El psicoanalista",
+    "genero": "Thriller",
+    "plataforma": "Audible",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-06-08T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un thriller psicológico muy bien logrado. El final es sorprendente.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709b"
+    },
+    "nombre": "The Handmaid's Tale",
+    "genero": "Distopía",
+    "plataforma": "Amazon Prime",
+    "estado": "Pendiente",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un tema duro, pero muy importante. Quiero verla, pero me da un poco de miedo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709c"
+    },
+    "nombre": "Mad Max: Fury Road",
+    "genero": "Acción",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-25T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Pura adrenalina de principio a fin. Un espectáculo visual y auditivo.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709d"
+    },
+    "nombre": "El nombre de la rosa",
+    "genero": "Misterio",
+    "plataforma": null,
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-01-10T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una lectura exigente pero muy gratificante. La ambientación histórica es fascinante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709e"
+    },
+    "nombre": "Peaky Blinders",
+    "genero": "Crimen",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me gusta la estética y el personaje de Tommy Shelby. La música es genial.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d709f"
+    },
+    "nombre": "Coraline",
+    "genero": "Animación",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-03-09T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Una película de animación 'stop-motion' muy original y con una atmósfera única.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a0"
+    },
+    "nombre": "Sapiens: De animales a dioses",
+    "genero": "Historia",
+    "plataforma": "Kindle",
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Un libro que te hace replantearte muchas cosas. Muy interesante y bien escrito.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a1"
+    },
+    "nombre": "Avatar",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-04-10T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Visualmente un hito, pero la historia es un poco predecible.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a2"
+    },
+    "nombre": "The Mandalorian",
+    "genero": "Ciencia Ficción",
+    "plataforma": "Disney+",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encantan las aventuras en el universo de Star Wars. El personaje de Grogu es adorable.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a3"
+    },
+    "nombre": "El nombre del viento",
+    "genero": "Fantasía",
+    "plataforma": null,
+    "estado": "En progreso",
+    "formato": "Libro",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me está gustando mucho la prosa del autor.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a4"
+    },
+    "nombre": "Spider-Man: Across the Spider-Verse",
+    "genero": "Animación",
+    "plataforma": "Disney+",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-28T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Visualmente una obra de arte, con una historia emocionante.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a5"
+    },
+    "nombre": "The Last of Us",
+    "genero": "Drama",
+    "plataforma": "HBO Max",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-04-19T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Increíble adaptación del videojuego. Actuaciones de 10.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a6"
+    },
+    "nombre": "El Principito",
+    "genero": "Aventura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2023-11-05T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Un libro con un mensaje muy bonito y profundo. Ideal para todas las edades.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a7"
+    },
+    "nombre": "Los Bridgerton",
+    "genero": "Romance",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Una serie ligera y entretenida para pasar el rato.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a8"
+    },
+    "nombre": "Blade Runner 2049",
+    "genero": "Ciencia Ficción",
+    "plataforma": "HBO Max",
+    "estado": "Pendiente",
+    "formato": "Película",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me han dicho que es muy buena, la tengo en mi lista.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70a9"
+    },
+    "nombre": "El resplandor",
+    "genero": "Terror",
+    "plataforma": "Netflix",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-01-08T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "Un clásico del terror psicológico. La actuación de Jack Nicholson es magistral.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70aa"
+    },
+    "nombre": "Sherlock Holmes",
+    "genero": "Misterio",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Serie",
+    "fecha_terminacion": {
+      "$date": "2024-03-25T00:00:00.000Z"
+    },
+    "valoracion": 4,
+    "resena": "Muy buena, aunque la última temporada se sintió un poco forzada.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7001"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70ab"
+    },
+    "nombre": "La metamorfosis",
+    "genero": "Literatura",
+    "plataforma": "Kindle",
+    "estado": "Terminado",
+    "formato": "Libro",
+    "fecha_terminacion": {
+      "$date": "2024-02-11T00:00:00.000Z"
+    },
+    "valoracion": 3,
+    "resena": "Interesante, pero un poco extraña para mi gusto.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7002"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70ac"
+    },
+    "nombre": "The Crown",
+    "genero": "Drama Histórico",
+    "plataforma": "Netflix",
+    "estado": "En progreso",
+    "formato": "Serie",
+    "fecha_terminacion": null,
+    "valoracion": null,
+    "resena": "Me encanta la recreación de la historia de la realeza británica.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7003"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66a0d24e934a3b75960d70ad"
+    },
+    "nombre": "Pulp Fiction",
+    "genero": "Crimen",
+    "plataforma": "Amazon Prime",
+    "estado": "Terminado",
+    "formato": "Película",
+    "fecha_terminacion": {
+      "$date": "2024-05-02T00:00:00.000Z"
+    },
+    "valoracion": 5,
+    "resena": "El estilo de Tarantino es inconfundible. Diálogos geniales y personajes icónicos.",
+    "usuario_id": {
+      "$oid": "66a0d24e934a3b75960d7004"
+    }
+  }
+]
